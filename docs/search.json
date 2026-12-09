@@ -4,7 +4,7 @@
     "href": "kalendar.html",
     "title": "Kurskalendar",
     "section": "",
-    "text": "modul\ndatum\ntitel\n\n\n\n\nKick-off\n14 Januar 2027\nKick-off\n\n\nModul 01\n21 Januar 2027\nWillkommen zum Kurs & Werkzeugkiste & Kollaboratives Arbeiten mit GitHub I\n\n\nModul 02\n28 Januar 2027\nExplorative Datenanalyse durch Visualisierung & Digitaler Arbeitsplatz (DAP) & R-Community\n\n\nModul 03\n04 Februar 2027\nDaten Transformation mit dplyr\n\n\nModul 04\n11 Februar 2027\nDaten Import & Daten Management & Kollaboratives Arbeiten mit GitHub II\n\n\nModul 05\n25 Februar 2027\nBedingte Anweisungen & Datumswerte & OGD Ressourcen\n\n\nModul 06\n04 März 2027\nDaten Typen & Vektoren & Iteration I (for loops)\n\n\nModul 07\n11 März 2027\nDatenformen lang und breit & Daten zusammenfügen\n\n\nModul 08\n18 März 2027\nMit Text Daten arbeiten & KTZH Corporate Design mit statR\n\n\nModul 09\n01 April 2027\nErstellung von Berichten und Folien mit Quarto\n\n\nModul 10\n08 April 2027\nFunktionen schreiben & Parameterisierung von Berichten\n\n\nAbschlussprojekt\n15 April 2027\nAbgabe Abschlussprojekt\n\n\nAbschlussveranstaltung\n22 April 2027\nAbschlussveranstaltung",
+    "text": "modul\ndatum\ntitel\n\n\n\n\nModul 01\n21 Januar 2027\nWillkommen zum Kurs & Werkzeugkiste & Kollaboratives Arbeiten mit GitHub I\n\n\nModul 02\n28 Januar 2027\nExplorative Datenanalyse durch Visualisierung & Digitaler Arbeitsplatz (DAP) & R-Community\n\n\nModul 03\n04 Februar 2027\nDaten Transformation mit dplyr\n\n\nModul 04\n11 Februar 2027\nDaten Import & Daten Management & Kollaboratives Arbeiten mit GitHub II\n\n\nModul 05\n25 Februar 2027\nBedingte Anweisungen & Datumswerte & OGD Ressourcen\n\n\nModul 06\n04 März 2027\nDaten Typen & Vektoren & Iteration I (for loops)\n\n\nModul 07\n11 März 2027\nDatenformen lang und breit & Daten zusammenfügen\n\n\nModul 08\n18 März 2027\nMit Text Daten arbeiten & KTZH Corporate Design mit statR\n\n\nModul 09\n01 April 2027\nErstellung von Berichten und Folien mit Quarto\n\n\nModul 10\n08 April 2027\nFunktionen schreiben & Parameterisierung von Berichten\n\n\nAbschlussprojekt\n15 April 2027\nAbgabe Abschlussprojekt\n\n\nAbschlussveranstaltung\n22 April 2027\nAbschlussveranstaltung",
     "crumbs": [
       "Kurskalender"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612063616c656e646172203e7d7d-wann-findet-dieser-kurs-statt",
     "title": "Vorbereitung - rstatsZH Kurs 013",
     "section": " Wann findet dieser Kurs statt?",
-    "text": "Wann findet dieser Kurs statt?\nWir treffen uns ab 14. Januar 2027 jeweils von 12:30 bis 15:00 Uhr auf MS Teams. Der Link wird über eine Kalendareinladung verschickt.\nVor Tag 1 müsst ihr einige Aufgaben zur Vorbereitung auf den Kurs erledigen. Diese Vorarbeiten stellen sicher, dass wir unsere gemeinsame Zeit auf das Lernen konzentrieren können, anstatt die Infrastruktur einzurichten.",
+    "text": "Wann findet dieser Kurs statt?\nWir treffen uns ab 21. Januar 2027 jeweils von 13:00 bis 15:30 Uhr auf MS Teams. Der Link wird über eine Kalendareinladung verschickt.\nVor Tag 1 müsst ihr einige Aufgaben zur Vorbereitung auf den Kurs erledigen. Diese Vorarbeiten stellen sicher, dass wir unsere gemeinsame Zeit auf das Lernen konzentrieren können, anstatt die Infrastruktur einzurichten.",
     "crumbs": [
       "Vorbereitung"
     ]
