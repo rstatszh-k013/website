@@ -58,7 +58,7 @@ Behandle deine Zugriffstoken wie Passwörter und bewahre sie sicher auf (z.B. in
 
 8. Gib deinem Token im Feld ["Note"]{.highlight-yellow} einen aussagekräftigen Namen, z.B.: `GITHUB_PAT`. Dieser Name hilft dir später, den Token zu identifizieren.
 
-9. Wähle unter ["Expiration"]{.highlight-yellow} (Ablaufdatum) die Option ["90 days"]{.highlight-yellow} aus.
+9. Wähle unter ["Expiration"]{.highlight-yellow} (Ablaufdatum) die Option ["Custom"]{.highlight-yellow} aus und setze das Datum auf den 31. Mai 2027. So bleibt dein Token bis nach dem Ende des Kurses gültig.
 
 10. Setze unter ["Select scopes"]{.highlight-yellow} (Berechtigungen auswählen) die Häkchen bei den folgenden drei Optionen: `repo`, `workflow` und `user`. Diese Berechtigungen erlauben dir den Zugriff auf Repositories, GitHub Actions und deine Benutzerdaten.
 
